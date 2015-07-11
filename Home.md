@@ -4,16 +4,30 @@ Welcome to the wiki for ProjectGlorious, this is where the design document and g
 These are pages that describe how the game will be designed, rather than the game's planned content:
 - [[Tenets]], for Design Tenets that the game will follow.
 - [[Design Issues]], challenges to navigate in regards to the game's design.
+- [[Loot]], for manifesto of loot design and loot elements
+- [[Fainting]], for the how the game deals with fainting/death
+- [[References]], for things referred/to refer to when designing the game
 
 # Game Elements
 These are pages that describe the actual content of the game and how it will work, rather than data about the game and it's design or development.
 
-- [[Dungeons]]
-- [[Characters]]
-- [[Skills]]
-- [[Items]]
+- [[Dungeons]], the types of dungeons and content within them
+- [[Enemies]], the types of enemies
+- [[Bosses]], the bosses in the game
+- [[Characters]], the manifesto of characters and their makeup
+- [[Skills]], the skills within the game that characters can have
+- [[Items]], the items or item scaffolds that characters can get
+- [[Weapons]], the weapons that a character can start with
+- [[AI]]
+- [[Elements]], the element attributes within the game
+- [[Stats]], for the stats each character will get
+- [[StatusEffects]], for buffs, debuffs and general spell effects
 
 # Technical Elements
 These are pages that describe the technical material on how the programming and development is planned
 
 - [[DunGen]], the manifest for DunGen, the system the game will use for generating random dungeons.
+- [[CharacterScreen]]. the screen which players use to select and build a character and dungeon
+- [[MainModules]]
+- [[EnemyGen]], for how the game will deal with procedurally generated enemies
+- [[Puzzles]], for types of puzzles and puzzle ideas that will go into dungeons

@@ -7,12 +7,12 @@ These are pages that describe how the game will be designed, rather than the gam
 # Game Elements
 These are pages that describe the actual content of the game and how it will work, rather than data about the game and it's design or development.
 
-- [Dungeons]
-- [Characters]
-- [Skills]
-- [Items]
+- [[Dungeons]]
+- [[Characters]]
+- [[Skills]]
+- [[Items]]
 
 # Technical Elements
 These are pages that describe the technical material on how the programming and development is planned
 
-- [DunGen], the manifest for DunGen, the system the game will use for generating random dungeons.
+- [[DunGen]], the manifest for DunGen, the system the game will use for generating random dungeons.

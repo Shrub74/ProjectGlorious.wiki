@@ -18,5 +18,7 @@
 
 **Mace**: Light smashing weapon
 
+**Crossbow**: Halfway between a Bow and a Pistol
+
 || ||<-- Blunt/Crushing||Sharp/Piercing -->|| ||
 || || || || ||

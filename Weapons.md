@@ -24,3 +24,6 @@
 
 || ||<-- Blunt/Crushing||Sharp/Piercing -->|| ||
 || || || || ||
+
+https://en.wikipedia.org/wiki/List_of_medieval_weapons
+https://en.wikipedia.org/wiki/List_of_premodern_combat_weapons

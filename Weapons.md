@@ -20,5 +20,7 @@
 
 **Crossbow**: Halfway between a Bow and a Pistol
 
+**Projectiles**: Thrown weapons. Requires ammo.
+
 || ||<-- Blunt/Crushing||Sharp/Piercing -->|| ||
 || || || || ||

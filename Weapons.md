@@ -1,6 +1,6 @@
 **Sword**: Most basic weapon. Attacks well**
 
-Halberd/Two Hander**:
+Halberd/Two Hander**: Large sword**
 
 Shield**: Defends well, can bash and refract projectiles**
 

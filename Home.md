@@ -33,3 +33,4 @@ These are pages that describe the technical material on how the programming and 
 - [[MainModules]]
 - [[EnemyGen]], for how the game will deal with procedurally generated enemies
 - [[Puzzles]], for types of puzzles and puzzle ideas that will go into dungeons
+- [[Rarity]], for how rarity and chance are calculated

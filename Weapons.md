@@ -1,4 +1,4 @@
-Sword**: Most basic weapon. Attacks well**
+**Sword**: Most basic weapon. Attacks well**
 
 Halberd/Two Hander**:
 

@@ -1,3 +1,5 @@
+Four players enter a dungeon. They don't have any money, but they have a particular set of skills. Skills that make them a nightmare for dungeons like you.
+
 Welcome to the wiki for ProjectGlorious, this is where the design document and game encyclopedia is held. It is sorted into groupings here on the front page
 
 # Design Elements

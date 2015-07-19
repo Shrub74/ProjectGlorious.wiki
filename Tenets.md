@@ -13,3 +13,8 @@
 7) Avoid avatar strength, give the player strength.
 
 8) Dungeons should adjust to the current state of the party.
+
+## Aesthetics of Play:
+- Discovery, game as uncharted territory
+- Challenge, game as obstacle-course
+- Fellowship, game as social framework

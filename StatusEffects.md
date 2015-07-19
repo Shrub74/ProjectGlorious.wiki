@@ -1,6 +1,6 @@
 ## Buffs ##
 ### Stat+ ###
-Increases a stat temporarily
+Increases a [[stat||Stats]] temporarily
 
 ### Magic Barrier ###
 Nerfs or completely negates magic damage and effects

@@ -4,6 +4,7 @@ Welcome to the wiki for ProjectGlorious, this is where the design document and g
 
 # Design Elements
 These are pages that describe how the game will be designed, rather than the game's planned content:
+- [[Roadmap]], for planned features and their priorities.
 - [[Tenets]], for Design Tenets that the game will follow.
 - [[Design Issues]], challenges to navigate in regards to the game's design.
 - [[Loot]], for manifesto of loot design and loot elements.

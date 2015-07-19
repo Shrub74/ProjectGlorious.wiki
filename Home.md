@@ -9,6 +9,9 @@ These are pages that describe how the game will be designed, rather than the gam
 - [[Loot]], for manifesto of loot design and loot elements
 - [[Fainting]], for the how the game deals with fainting/death
 - [[References]], for things referred/to refer to when designing the game
+- [[Puzzles]], for types of puzzles and puzzle ideas that will go into dungeons
+- [[Rarity]], for how rarity and chance are calculated
+- [[Traps]], for trap ideas in dungeons
 
 # Game Elements
 These are pages that describe the actual content of the game and how it will work, rather than data about the game and it's design or development.
@@ -32,5 +35,3 @@ These are pages that describe the technical material on how the programming and 
 - [[CharacterScreen]]. the screen which players use to select and build a character and dungeon
 - [[MainModules]]
 - [[EnemyGen]], for how the game will deal with procedurally generated enemies
-- [[Puzzles]], for types of puzzles and puzzle ideas that will go into dungeons
-- [[Rarity]], for how rarity and chance are calculated

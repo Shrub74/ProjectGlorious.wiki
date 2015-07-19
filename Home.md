@@ -6,12 +6,13 @@ Welcome to the wiki for ProjectGlorious, this is where the design document and g
 These are pages that describe how the game will be designed, rather than the game's planned content:
 - [[Tenets]], for Design Tenets that the game will follow.
 - [[Design Issues]], challenges to navigate in regards to the game's design.
-- [[Loot]], for manifesto of loot design and loot elements
-- [[Fainting]], for the how the game deals with fainting/death
-- [[References]], for things referred/to refer to when designing the game
-- [[Puzzles]], for types of puzzles and puzzle ideas that will go into dungeons
-- [[Rarity]], for how rarity and chance are calculated
-- [[Traps]], for trap ideas in dungeons
+- [[Loot]], for manifesto of loot design and loot elements.
+- [[Fainting]], for the how the game deals with fainting/death.
+- [[References]], for things referred/to refer to when designing the game.
+- [[Puzzles]], for types of puzzles and puzzle ideas that will go into dungeons.
+- [[Rarity]], for how rarity and chance are calculated.
+- [[Traps]], for trap ideas in dungeons.
+- [[Interface]], for the User Interface design ideas.
 
 # Game Elements
 These are pages that describe the actual content of the game and how it will work, rather than data about the game and it's design or development.

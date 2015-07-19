@@ -14,3 +14,4 @@
 
 ## Priority 8:
 - Accessibility for the Disabled
+- Lore and Worldbuilding

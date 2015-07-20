@@ -38,3 +38,4 @@ These are pages that describe the technical material on how the programming and 
 - [[CharacterScreen]]. the screen which players use to select and build a character and dungeon
 - [[MainModules]]
 - [[EnemyGen]], for how the game will deal with procedurally generated enemies
+- [[Objects]], for in game objects and their specifications

@@ -1,0 +1,1 @@
+A *dungeon* is the entire level that the players clear. A *floor* is an individual section of the dungeon. The dungeon is sorted into a number of floors. Floors contain *rooms*, which are sections of the floor. Rooms are connected with *hallways*.

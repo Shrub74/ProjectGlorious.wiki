@@ -14,6 +14,7 @@ These are pages that describe how the game will be designed, rather than the gam
 - [[Rarity]], for how rarity and chance are calculated.
 - [[Traps]], for trap ideas in dungeons.
 - [[Interface]], for the User Interface design ideas.
+- [[Dungeon Design|Dungeon_Design]], for how dungeons are designed.
 
 # Game Elements
 These are pages that describe the actual content of the game and how it will work, rather than data about the game and it's design or development.

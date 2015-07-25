@@ -13,4 +13,9 @@ Items:
 - Should there be equipment or just potions and buffs?
 - Should there be powerful items that change the game?
 
+Interface:
+- Whether to include use of the mouse?
+- Should there be sub-menus for a skill?
+- How to properly interface for weapon switching and item use?
+
 Dungeon Design

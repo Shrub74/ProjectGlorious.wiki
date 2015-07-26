@@ -1,6 +1,8 @@
 ## Priority 1:
 - Minimum Viable Product
 - ~Object interaction~
+- Animation
+- Sound
 - Map scrolling
 - Basic Combat
 - Skill Selection

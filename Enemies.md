@@ -53,3 +53,6 @@ Roboticist/Electricist.
 
 ### Stone Snake ###
 A snake made of stone
+
+### Superb Owl / Powerful Owl ###
+Weird owl names

@@ -33,3 +33,11 @@ Boss: [Der Ritter](Bosses#Der_Ritter.md)
 ### Mix-up Dungeon ###
 
 Players start at different locations in the Dungeon.
+
+### Oldest City ###
+
+Some analogue of Dobrovody, set in some analogue of Ukraine. An ancient buried city.
+
+### Fur Trader Place ###
+
+Something set in the Russian Winter. Something to do with Fur Traders. Cabins and forests and snow and fire.

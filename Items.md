@@ -9,3 +9,8 @@ Add your content here.
   * **Hunter's Helper**: A healthy ale to drink. Restores health or something
   * **Lore Books**: Different books that contain lore. Can be sold for a price.
   * **Keeping Pouch**: Allows a player to store 3 items, these items can be looted from a dead player's corpse if they revive.
+
+# Status Effect Items #
+  * **Smelling Salts**: Wakes up a sleeping/paralyzed player
+  * **Antidotes**: Cures poison
+  * **

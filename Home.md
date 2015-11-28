@@ -24,6 +24,7 @@ These are pages that describe the actual content of the game and how it will wor
 - [[Bosses]], the bosses in the game
 - [[Characters]], the manifesto of characters and their makeup
 - [[Skills]], the skills within the game that characters can have
+- [[Spells]], the spells a magic user can cast
 - [[Items]], the items or item scaffolds that characters can get
 - [[Weapons]], the weapons that a character can start with
 - [[AI]]

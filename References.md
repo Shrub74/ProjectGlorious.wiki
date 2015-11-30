@@ -18,3 +18,10 @@ https://en.wikipedia.org/wiki/Baron_Samedi
 Vinegaroon
 Kojima
 Baron Samedi
+Väinämöinen
+Domovoi -> Barabashka
+Alkonost
+Occopirmus
+Suaixtix
+Chernobog
+Damned Irene

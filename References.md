@@ -16,3 +16,5 @@ https://en.wikipedia.org/wiki/Baron_Samedi
 # List of words to use for later #
 
 Vinegaroon
+Kojima
+Baron Samedi

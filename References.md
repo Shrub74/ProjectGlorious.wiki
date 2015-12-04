@@ -26,3 +26,4 @@ Suaixtix
 Chernobog
 Damned Irene
 Lo Shu Square
+Fritz Zwicky

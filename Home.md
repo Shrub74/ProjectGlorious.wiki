@@ -40,3 +40,8 @@ These are pages that describe the technical material on how the programming and 
 - [[MainModules]]
 - [[EnemyGen]], for how the game will deal with procedurally generated enemies
 - [[Objects]], for in game objects and their specifications
+
+# Lore
+Miscellaneous game universe information and such
+
+- [[Religion]], for religions within the game universe

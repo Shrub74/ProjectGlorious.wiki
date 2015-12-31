@@ -17,4 +17,3 @@
 - Became monotheistic since Religion 1's other Gods were forgotten in favour of Religion 2's God
 - Combat is righteous, War is necessary sin, a corruption of combat
 - Shaolin Monk influence
-- 

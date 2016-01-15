@@ -31,6 +31,7 @@ These are pages that describe the actual content of the game and how it will wor
 - [[Elements]], the element attributes within the game
 - [[Stats]], for the stats each character will get
 - [[StatusEffects]], for buffs, debuffs and general spell effects
+- [[NPCs]], for characters that appear that the player can interact with
 
 # Technical Elements
 These are pages that describe the technical material on how the programming and development is planned

@@ -1,0 +1,3 @@
+# Shopkeepers:
+
+A dungeon will sometimes have merchants in them. These merchants will be selected from a pool of merchants in the game. Some merchants can only appear in certain dungeons, but on the whole it should be possible for every merchant to be met. Each merchant will be a fleshed character, have some lore, can be spoken to, and carry select goods. Some merchants carry rare and unique goods.

@@ -18,15 +18,31 @@ https://en.wikipedia.org/wiki/Serbian_folk_astronomy
 # List of words to use for later #
 
 Vinegaroon
+
 Kojima
+
 Baron Samedi
+
 Väinämöinen
+
 Domovoi -> Barabashka
+
 Alkonost
+
 Occopirmus
+
 Suaixtix
+
 Chernobog
+
 Damned Irene
+
 Lo Shu Square
+
 Fritz Zwicky
+
 Gods of Wind and Thunder
+
+Pondicherry
+
+Travancore

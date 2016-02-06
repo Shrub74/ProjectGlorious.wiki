@@ -66,3 +66,5 @@ Notable Swords - Wikipedia
 Babieca/Barbieca/Bavieca
 
 Sword of Mars/Isten Kardja
+
+Minkot Samamkulet, The Cobra's Bite

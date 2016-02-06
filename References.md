@@ -65,4 +65,4 @@ Notable Swords - Wikipedia
 
 Babieca/Barbieca/Bavieca
 
-Sword of Mars
+Sword of Mars/Isten Kardja

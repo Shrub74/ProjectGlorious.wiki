@@ -56,3 +56,11 @@ Hapax Legomenon
 Voynich Manuscript
 
 El Cid/The Lord
+
+Tizona
+
+Durendal
+
+Notable Swords - Wikipedia
+
+Babieca/Barbieca/Bavieca

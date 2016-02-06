@@ -50,3 +50,7 @@ Travancore
 Lungless Spiders
 
 Kurofune/Black Ships
+
+Hapax Legomenon
+
+Voynich Manuscript

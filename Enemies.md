@@ -54,5 +54,11 @@ Roboticist/Electricist.
 ### Stone Snake ###
 A snake made of stone
 
-### Superb Owl / Powerful Owl ###
-Weird owl names
+### Owls of Suaixtix ###
+Ninox, the Suberb
+
+Tyto, the Powerful
+
+Aegolius, the Laughing
+
+All 3 are messengers of Suaixtix

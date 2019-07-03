@@ -1,9 +1,9 @@
 ## Priority 1:
-- Minimum Viable Product
+- ~Minimum Viable Product~
 - ~Object interaction~
-- Animation
-- Sound
-- Map scrolling
+- ~Animation~
+- ~Sound~
+- ~Map scrolling~
 - Basic Combat
 - Skill Selection
 - Working Puzzles
@@ -14,7 +14,7 @@
 - Dungeon Generation
 
 ## Priority 3:
-- Multiplayer Architecture
+- ~Multiplayer Architecture~
 - Dungeon Map
 
 ## Priority 8:

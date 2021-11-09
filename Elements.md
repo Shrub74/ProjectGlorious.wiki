@@ -37,8 +37,7 @@ Not sure if I want to keep Platonic elements or use Chinese or some other system
 | Fire |Oil of Vitriol| - | - |Phlogiston|Brimstone|Pitchblende|Ifrit Embers|Fire Dissolver|
 | Sulphur | | | | | | | |Sulphur Dissolver|
 | Mercury | | | | | | | |Mercury Dissolver|
-| Salt | | | | |
-Plumbago| | |Salt Dissolver|
+| Salt | | | | |Plumbago| | |Salt Dissolver|
 | Void |Water Dissolver|Air Dissolver|Earth Dissolver|Fire Dissolver|Sulphur Dissolver|Mercury Dissolver|Salt Dissolver|Alkahest|
 
 

@@ -17,4 +17,4 @@ Add your content here.
 
 
 # Alchemical #
-[Moonstone]
+[[Moonstone]]

@@ -1,0 +1,1 @@
+A moon infused with Selenine energies. Perhaps even a shard from the moon. Has odd effects.

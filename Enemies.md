@@ -57,6 +57,9 @@ A snake made of stone
 ### Owls of Suaixtix ###
 Ninox, the Suberb
 
+### Dusk Coyote ###
+A smouldering candle coyote
+
 Tyto, the Powerful
 
 Aegolius, the Laughing
